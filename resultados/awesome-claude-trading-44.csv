@@ -1,0 +1,23 @@
+estrategia,familia,status,inicio,fim,retorno_total_pct,retorno_anual_pct,drawdown_max_pct,meses_positivos_pct,sharpe_rf0,notas
+Cross-sectional momentum,Ações,Fiel (universo reduzido),2023-12-12,2026-12-11,-23.34,-8.48,-53.22,48.6,-0.229,"Top2/bottom2, equal-weight, mensal; short com aluguel estimado 2% a.a."
+Short-term reversal,Ações,Fiel,2023-12-12,2026-12-11,-51.91,-21.67,-60.2,45.9,-0.861,"Bottom2/top2 semanal, sem filtro de notícias; turnover alto."
+52-week-high momentum,Ações,Fiel (universo reduzido),2023-12-12,2026-12-11,-17.82,-6.34,-41.66,48.6,-0.31,Fechamento/máxima de fechamentos 252d; top3/bottom3 mensal.
+Low-volatility anomaly,Ações,Fiel (universo reduzido),2023-12-12,2026-12-11,0.13,0.04,-31.57,54.1,0.101,"3 menos voláteis (vol 252d), equal-weight, long-only, mensal."
+Betting against beta,Ações,Adaptada,2023-12-12,2026-12-11,-20.81,-7.49,-61.85,54.1,-0.055,"Beta 252d vs Ibovespa, shrinkage 0,6 p/ 1, pernas escaladas p/ beta 1; aluguel 2% a.a. e financiamento da alavancagem 10% a.a. estimados."
+Industry / sector momentum,Ações,Adaptada,2023-12-12,2026-12-11,-22.55,-8.17,-40.24,51.4,-0.256,"ADAPTAÇÃO: setores mapeados nas 10 ações (não ETFs setoriais), retorno 6m, top3 setores, mensal."
+Turn-of-the-month effect,Ações,Adaptada,2023-12-12,2026-12-11,11.22,3.61,-9.01,48.6,0.375,ADAPTAÇÃO: cesta equal-weight das 10 em vez de índice; caixa 0%.
+Overnight vs intraday returns,Ações,Adaptada,2023-12-12,2026-12-11,-5.17,-1.75,-22.29,48.6,-0.024,"ADAPTAÇÃO: long cesta equal-weight fechamento->abertura, caixa intraday; custo 0,03% por lado todo dia."
+Pairs trading,Ações,Adaptada,2023-12-12,2026-12-11,-4.4,-1.49,-17.96,43.2,-0.123,"ADAPTAÇÃO pré-registrada: par ITUB4/BBDC4, beta 252d, z 60d, entra |z|>2, sai |z|<0,5, stop |z|>3,5, gross 1."
+Dual momentum,Multi-ativo,Fiel,2023-12-12,2026-12-11,47.87,13.94,-18.76,64.9,0.88,"SPY/EFA vencedor 12m se superar BIL, senão AGG; mensal; preços ajustados."
+Trend-filter asset allocation (10-month SMA),Multi-ativo,Fiel,2023-12-12,2026-12-11,21.92,6.83,-7.22,70.3,0.948,5 ETFs 20% cada se acima da SMA de 10 fechamentos mensais; caixa 0%.
+Halloween effect (Sell in May),Multi-ativo,Adaptada,2023-12-12,2026-12-11,13.57,4.33,-18.76,73.0,0.383,"ADAPTAÇÃO: SPY nov-abr, BIL mai-out; só 3 ciclos."
+Risk parity,Multi-ativo,Adaptada,2023-12-12,2026-12-11,38.06,11.36,-6.28,73.0,1.574,"ADAPTAÇÃO: SPY/IEF/GLD/DBC, peso 1/vol 6m normalizado, sem alavancagem, mensal."
+Time-series momentum,Multi-ativo,Adaptada,2023-12-12,2026-12-11,11.38,3.66,-6.87,62.2,0.635,"ADAPTAÇÃO: 10 ETFs, sinal 12m, alvo vol 10%/ativo dividido por 10, teto 25%/ativo, mensal; aluguel shorts 2% a.a."
+Volatility-managed portfolios,Multi-ativo,Adaptada,2023-12-12,2026-12-11,12.83,4.11,-12.87,56.8,0.405,"ADAPTAÇÃO/overlay: cesta equal-weight B3, vol-alvo 10%, EWMA substituído por vol 20d, teto 1x, mensal."
+Commodity momentum,Commodities,Adaptada,2023-12-12,2026-12-11,23.67,7.34,-20.76,56.8,0.592,"ADAPTAÇÃO: 9 ETFs de commodity individual (não 25 futuros ajustados), tercis 12m, risco igual aprox. 1/vol, mensal."
+Crypto trend following,Cripto,Fiel (parâmetros pré-registrados),2023-12-12,2026-12-10,56.39,16.1,-32.68,32.4,0.562,"BTC/ETH, preço>SMA50, vol 30d anualizada 365, alvo 40% por ativo com metade do capital-base, rebalanceamento semanal; custo 0,03%/lado otimista."
+"Donchian 55/20 (nosso, mesma janela)",Benchmark nosso,Recalculado na janela,2023-12-13,2026-12-11,28.18,8.64,-21.83,48.6,0.603,Curva dos testes anteriores normalizada no início da janela; regras/custos originais.
+"Pivô zero a zero (nosso, mesma janela)",Benchmark nosso,Recalculado na janela,2023-12-13,2026-12-11,25.3,7.82,-5.97,67.6,1.174,Curva dos testes anteriores normalizada no início da janela; regras/custos originais.
+"MM50/200 (nosso, mesma janela)",Benchmark nosso,Recalculado na janela,2023-12-13,2026-12-11,25.08,7.76,-14.1,45.9,0.629,Curva dos testes anteriores normalizada no início da janela; regras/custos originais.
+Ibovespa buy-and-hold,Benchmark,Referência,2023-12-12,2026-12-11,30.14,9.19,-21.51,54.1,0.575,"Índice, sem custos/IR."
+Cesta equal-weight 10 large caps,Benchmark,Referência,2023-12-12,2026-12-11,25.79,7.95,-22.93,56.8,0.459,Sem IR; cesta com custo inicial/rebalanceamentos implícitos do motor.

@@ -1,0 +1,6 @@
+estrategia,inicio,fim,retorno_total_pct,retorno_anualizado_pct,volatilidade_pct,sharpe_rf0,drawdown_max_pct,meses_positivos_pct,operacoes,acerto_pct,r_medio,r_ic95_inf,r_ic95_sup
+Donchian 55/20 diversificado,2000-03-20,2026-12-11,1009.04,9.42,10.5,0.882,-21.83,53.0,586,39.9,0.931,0.525,1.338
+Rompimento do pivô + zero a zero,2000-01-03,2026-12-11,338.22,5.64,5.89,0.965,-11.89,57.9,319,42.6,0.489,0.338,0.64
+MM50/200 large caps B3,2000-01-03,2026-12-11,524.62,7.04,11.99,0.63,-27.83,46.7,1027,25.2,0.212,0.085,0.339
+Trend diversificado multi-ativo,2012-05-31,2026-12-11,223.21,8.41,15.04,0.62,-23.94,60.0,,,,,
+Combinação pesos iguais (4 sistemas diários),2012-06,2026-12,152.54,6.56,9.28,0.732,-14.53,52.6,,,,,

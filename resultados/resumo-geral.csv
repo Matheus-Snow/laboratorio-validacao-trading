@@ -1,0 +1,28 @@
+categoria,estrategia,periodo,operacoes,acerto_pct,r_medio,retorno_total_pct,drawdown_max_pct,meses_positivos_pct,veredito
+day trade,ORB EUA (1h),2024-2026,1017,47.8,-0.002,-1.54,-19.1,,sem edge
+day trade,ORB EUA exato (5min),60 dias,164,36.6,-0.142,-22.84,-31.0,,sem edge
+day trade,ORB B3 com taxa oficial,60 pregoes,170,33.5,-0.123,-32.15,-49.9,,sem edge
+day trade,HiLo 15min,60 dias,55,20.0,-0.107,,,,"sem edge"
+day trade,HiLo 1h,2 anos,69,18.8,-0.257,,,,"fechado"
+day trade,Inside Candle alvo 400,60 dias,60,43.3,0.455,,,,"fragil, amostra pequena"
+day trade,Inside Candle 400 so 12h-14h,31 pregoes,38,,0.893,,,,"unico candidato day trade; falta dado novo"
+day trade,VWAP minidolar,60 dias,222,15.3,-0.264,,,,"sem edge"
+day trade,Scalp 1min,6 dias,13,69.2,0.202,,,,"inconclusivo"
+forex/ouro,Fimathe T2 M15 spot,2023-2026,181,,,+17.51,-7.7,,"anos alternados; nao e renda estavel"
+swing B3,MM50/200,2017-2026,396,22.2,0.153,71.6,-22.3,,"candidato; IC inclui zero"
+swing B3,Rompimento do pivo alvo 2R,~9 anos,138,44.9,0.338,53.1,-18.2,,"candidato; autor prometia 93% de acerto"
+swing B3,Pivo + zero a zero apos +1R,~9 anos,142,40.1,0.374,64.7,-12.6,,"em validacao para a frente em papel"
+swing B3,Bull flag MACD+volume,~9 anos,32,28.1,-0.155,-5.0,-13.9,,"sem edge demonstrado"
+swing B3,Pullback ao nivel rompido,~9 anos,2,0.0,,-2.0,,"nao testavel como codificado"
+swing B3,SuperTrend (10,3),2016-2026,209,49.8,0.489,161.6,-11.0,58.3,"abaixo do buy-and-hold (+304,6%)"
+swing B3,UT Bot,2016-2026,1021,37.3,0.257,110.7,-32.3,55.0,"abaixo do buy-and-hold"
+swing B3,MACD classico 12/26/9,2016-2026,665,39.4,0.202,227.0,-22.7,56.7,"abaixo do buy-and-hold"
+swing forex,MM50/200 7 pares + ouro,3 anos,170,30.0,0.025,3.18,-18.9,30.6,"lucro todo do ouro; swap comeu o resto"
+literatura,Trend diversificado multi-ativo,2012-2026,,,,176.5,-23.9,57.7,"mesmo retorno do Ibovespa com metade do DD"
+literatura,Momentum B3 top-20,2013-2026,,,,252.1,-44.5,59.9,"2a metade +2,5% em ~7 anos"
+literatura,Donchian 55/20 diversificado,2012-2026,399,36.8,0.486,146.7,-21.8,49.2,"sinal estatistico mais forte; ainda insuficiente"
+alocacao,Crypto trend following,2023-2026,,,,56.4,-32.7,32.4,"hipotese gerada; multiplos testes"
+alocacao,Dual momentum,2023-2026,,,,47.9,-18.8,64.9,"hipotese gerada; multiplos testes"
+alocacao,Risk parity adaptado,2023-2026,,,,38.1,-6.3,73.0,"caminho mais suave; 2026 so +3,48%"
+alocacao,Trend filter 10 meses,2023-2026,,,,21.9,-7.2,70.3,"hipotese gerada; multiplos testes"
+combinacao,Pesos iguais 4 sistemas diarios,2012-2026,,,,152.5,-14.5,52.6,"suaviza; nao supera o pivo sozinho"
