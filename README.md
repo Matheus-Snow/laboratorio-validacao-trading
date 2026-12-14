@@ -93,6 +93,15 @@ congelados do Yahoo e viés de sobrevivência forte): Donchian +1.009%
 de 10% ao ano em boa parte do período — ou seja, retorno de 5,6% a
 9,4% ao ano antes de IR ficou abaixo ou perto da renda fixa.
 
+### Testes de 14/12/2026 (detalhes em [`docs/07-testes-14-12-2026.md`](docs/07-testes-14-12-2026.md))
+
+| Teste | Resultado principal | Veredito |
+|---|---|---|
+| Fable Strat Dia 1 (sistema de descoberta, 29 configurações em 8 cripto) | 27/29 dentro da amostra, **0/29 fora**; permutation test sem significância (melhor p = 0,061; limiar honesto p < 0,0017) | Sem edge; programa segue 14–20/12 |
+| Grok Bot (6 agentes, memecoins Solana) | Alegação de 12,19x/noite implausível com posição de 8%; Monte Carlo 0,0000% de reproduzir; réplica real em papel −23,8% e −10,7% | Sem edge |
+| MA9/MA21 (leitura de gráfico, interpretação pré-registrada) | +28,9% em ~10 anos de B3 contra +383,0% do buy-and-hold; fora da amostra CAGR 0,61% vs 10,14% | Sem edge |
+| Kronos (modelo open source de candles, rodado localmente) | Acerto de direção ≈48,6% em 449 janelas (PETR4, VALE3, Ibovespa, BTC); faixa de incerteza mal calibrada | Sem edge |
+
 ## Principais lições
 
 Detalhadas em [`docs/05-armadilhas-e-licoes.md`](docs/05-armadilhas-e-licoes.md).
@@ -140,7 +149,8 @@ meio. Detalhes em
 │   ├── 03-swing-b3.md         ← MM50/200, pivô, bull flag, SuperTrend...
 │   ├── 04-evidencia-e-alocacao.md ← Donchian, trend, momentum, 44 estratégias
 │   ├── 05-armadilhas-e-licoes.md
-│   └── 06-validacao-para-a-frente.md
+│   ├── 06-validacao-para-a-frente.md
+│   └── 07-testes-14-12-2026.md ← Fable Strat, Grok Bot, MA9/MA21, Kronos
 ├── skills/
 │   ├── trader-swing/          ← skill de swing em papel (hipóteses rotuladas)
 │   └── validacao-honesta/     ← skill reutilizável do protocolo
