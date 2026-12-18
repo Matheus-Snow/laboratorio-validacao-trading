@@ -102,6 +102,16 @@ de 10% ao ano em boa parte do período — ou seja, retorno de 5,6% a
 | MA9/MA21 (leitura de gráfico, interpretação pré-registrada) | +28,9% em ~10 anos de B3 contra +383,0% do buy-and-hold; fora da amostra CAGR 0,61% vs 10,14% | Sem edge |
 | Kronos (modelo open source de candles, rodado localmente) | Acerto de direção ≈48,6% em 449 janelas (PETR4, VALE3, Ibovespa, BTC); faixa de incerteza mal calibrada | Sem edge |
 
+### Fable Strat — 17 e 18/12/2026 (detalhes em [`docs/08-fable-strat-17-18-12-2026.md`](docs/08-fable-strat-17-18-12-2026.md))
+
+Formato novo: 3 estratégias novas por dia em papel, backtest de 3 anos,
+resultado mês a mês, custos de 0,15%/lado.
+
+| Data | Estratégias | Resultado | Veredito |
+|---|---|---|---|
+| 17/12/2026 | Reversão cross-sectional cripto; baixa volatilidade B3; spread BTC/ETH | Fora da amostra: −51,1%; +27,2% (caiu na robustez); −53,0% | 3 descartadas; acumulado **116 testes, 0 sobreviventes** |
+| 18/12/2026 | Dispersão cripto; Sharpe trailing B3; proximidade da máxima cripto | 33 configurações; fora da amostra: −52,7%; −11,2%; −55,4% | 3 descartadas; acumulado **152 testes, 0 sobreviventes**; Bonferroni 0,000329; estresse não acionado |
+
 ## Principais lições
 
 Detalhadas em [`docs/05-armadilhas-e-licoes.md`](docs/05-armadilhas-e-licoes.md).
@@ -150,7 +160,8 @@ meio. Detalhes em
 │   ├── 04-evidencia-e-alocacao.md ← Donchian, trend, momentum, 44 estratégias
 │   ├── 05-armadilhas-e-licoes.md
 │   ├── 06-validacao-para-a-frente.md
-│   └── 07-testes-14-12-2026.md ← Fable Strat, Grok Bot, MA9/MA21, Kronos
+│   ├── 07-testes-14-12-2026.md ← Fable Strat, Grok Bot, MA9/MA21, Kronos
+│   └── 08-fable-strat-17-18-12-2026.md ← 3 estratégias/dia, mês a mês
 ├── skills/
 │   ├── trader-swing/          ← skill de swing em papel (hipóteses rotuladas)
 │   └── validacao-honesta/     ← skill reutilizável do protocolo
